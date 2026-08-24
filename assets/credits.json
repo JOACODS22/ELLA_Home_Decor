@@ -1,0 +1,26 @@
+{
+  "product-chuquibamba-heritage": {
+    "id": "product-chuquibamba-heritage",
+    "src": "assets/img/product-chuquibamba-heritage.webp",
+    "title": "Poncho by Chuquibamba",
+    "creator": "Art Institute of Chicago",
+    "creator_url": "https://www.rawpixel.com/image/9033539/poncho-chuquibamba",
+    "license": "cc0",
+    "license_version": "1.0",
+    "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "foreign_landing_url": "https://www.rawpixel.com/image/9033539/poncho-chuquibamba",
+    "source": "rawpixel / Art Institute of Chicago"
+  },
+  "product-frazada-stripe": {
+    "id": "product-frazada-stripe",
+    "src": "assets/img/product-frazada-stripe.webp",
+    "title": "3 Alpaca Frazadas",
+    "creator": "jinyookim",
+    "creator_url": "https://www.flickr.com/photos/54238912@N00",
+    "license": "by",
+    "license_version": "2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0/",
+    "foreign_landing_url": "https://www.flickr.com/photos/54238912@N00/8467926497",
+    "source": "flickr"
+  }
+}
